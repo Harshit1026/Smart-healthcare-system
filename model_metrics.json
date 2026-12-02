@@ -1,0 +1,249 @@
+{
+  "dataset_size": 1800000,
+  "train_size": 1440000,
+  "test_size": 360000,
+  "feature_columns": [
+    "age",
+    "gender_code",
+    "spo2",
+    "heart_rate",
+    "bp_systolic",
+    "bp_diastolic",
+    "body_temp_c",
+    "respiratory_rate",
+    "ad8232_ecg_mv",
+    "ad8232_hrv_ms",
+    "ad8232_qrs_ms",
+    "ad8232_st_dev_mv",
+    "max30102_r_ratio",
+    "max30102_pi_pct",
+    "map_mmhg",
+    "pulse_pressure",
+    "shock_index",
+    "news2_score",
+    "symptom_chest_pain",
+    "symptom_shortness_breath",
+    "symptom_fever",
+    "symptom_dizziness",
+    "symptom_fatigue",
+    "symptom_palpitations",
+    "symptom_count"
+  ],
+  "risk_labels": {
+    "0": "Normal",
+    "1": "Low Risk",
+    "2": "Moderate Risk",
+    "3": "High Risk",
+    "4": "Critical Risk"
+  },
+  "evaluations": [
+    {
+      "model_name": "Linear Regression",
+      "task_type": "Regression (Risk Score 0-100)",
+      "train_samples": 1440000,
+      "test_samples": 360000,
+      "accuracy": 0.8317,
+      "f1_weighted": 0.838,
+      "precision_weighted": 0.8534,
+      "recall_weighted": 0.8317,
+      "roc_auc_high_risk": null,
+      "r2_score": 0.9532,
+      "rmse": 5.0648,
+      "mae": 3.9839,
+      "train_time_sec": 1.14
+    },
+    {
+      "model_name": "Logistic Regression",
+      "task_type": "Multi-Class Classification",
+      "train_samples": 1440000,
+      "test_samples": 360000,
+      "accuracy": 0.8941,
+      "f1_weighted": 0.8933,
+      "precision_weighted": 0.893,
+      "recall_weighted": 0.8941,
+      "roc_auc_high_risk": 0.9966,
+      "r2_score": null,
+      "rmse": null,
+      "mae": null,
+      "train_time_sec": 50.91
+    },
+    {
+      "model_name": "Isolation Forest",
+      "task_type": "Unsupervised Anomaly Detection",
+      "train_samples": 1440000,
+      "test_samples": 360000,
+      "accuracy": 0.9453,
+      "f1_weighted": 0.9472,
+      "precision_weighted": 0.9132,
+      "recall_weighted": 0.557,
+      "roc_auc_high_risk": 0.9694,
+      "r2_score": null,
+      "rmse": null,
+      "mae": 0.0607,
+      "anomaly_rate": 0.0607,
+      "train_time_sec": 39.09
+    },
+    {
+      "model_name": "HistGradientBoosting",
+      "task_type": "Multi-Class Classification",
+      "train_samples": 1440000,
+      "test_samples": 360000,
+      "accuracy": 0.9188,
+      "f1_weighted": 0.9185,
+      "precision_weighted": 0.9186,
+      "recall_weighted": 0.9188,
+      "roc_auc_high_risk": 0.9979,
+      "r2_score": null,
+      "rmse": null,
+      "mae": null,
+      "train_time_sec": 36.63
+    },
+    {
+      "model_name": "Random Forest",
+      "task_type": "Multi-Class Classification",
+      "train_samples": 1440000,
+      "test_samples": 360000,
+      "accuracy": 0.8924,
+      "f1_weighted": 0.8912,
+      "precision_weighted": 0.8922,
+      "recall_weighted": 0.8924,
+      "roc_auc_high_risk": 0.996,
+      "r2_score": null,
+      "rmse": null,
+      "mae": null,
+      "train_time_sec": 42.33
+    },
+    {
+      "model_name": "Decision Tree",
+      "task_type": "Multi-Class Classification",
+      "train_samples": 1440000,
+      "test_samples": 360000,
+      "accuracy": 0.8752,
+      "f1_weighted": 0.8747,
+      "precision_weighted": 0.8746,
+      "recall_weighted": 0.8752,
+      "roc_auc_high_risk": 0.9932,
+      "r2_score": null,
+      "rmse": null,
+      "mae": null,
+      "train_time_sec": 45.48
+    },
+    {
+      "model_name": "MLP Neural Network",
+      "task_type": "Multi-Class Deep Neural Net",
+      "train_samples": 1440000,
+      "test_samples": 360000,
+      "accuracy": 0.9222,
+      "f1_weighted": 0.9218,
+      "precision_weighted": 0.9216,
+      "recall_weighted": 0.9222,
+      "roc_auc_high_risk": 0.9984,
+      "r2_score": null,
+      "rmse": null,
+      "mae": null,
+      "train_time_sec": 46.41
+    }
+  ],
+  "feature_importances": {
+    "spo2": 0.23998,
+    "max30102_r_ratio": 0.11491,
+    "heart_rate": 0.10745,
+    "bp_systolic": 0.09144,
+    "news2_score": 0.09091,
+    "symptom_count": 0.06032,
+    "map_mmhg": 0.05215,
+    "ad8232_hrv_ms": 0.04369,
+    "ad8232_qrs_ms": 0.02884,
+    "shock_index": 0.02851,
+    "pulse_pressure": 0.02229,
+    "respiratory_rate": 0.02007,
+    "bp_diastolic": 0.01861,
+    "ad8232_st_dev_mv": 0.01777,
+    "body_temp_c": 0.01747,
+    "age": 0.01282,
+    "max30102_pi_pct": 0.01012,
+    "symptom_chest_pain": 0.00797,
+    "symptom_shortness_breath": 0.00543,
+    "ad8232_ecg_mv": 0.00313,
+    "symptom_palpitations": 0.00273,
+    "symptom_fever": 0.00126,
+    "symptom_dizziness": 0.00106,
+    "symptom_fatigue": 0.00077,
+    "gender_code": 0.00028
+  },
+  "confusion_matrix_hgb": [
+    [
+      185542,
+      4810,
+      0,
+      0,
+      0
+    ],
+    [
+      5772,
+      38878,
+      4018,
+      0,
+      0
+    ],
+    [
+      0,
+      2655,
+      46361,
+      3886,
+      0
+    ],
+    [
+      0,
+      0,
+      3246,
+      44527,
+      1565
+    ],
+    [
+      0,
+      0,
+      0,
+      3263,
+      15477
+    ]
+  ],
+  "confusion_matrix_logreg": [
+    [
+      184771,
+      5581,
+      0,
+      0,
+      0
+    ],
+    [
+      7764,
+      36441,
+      4463,
+      0,
+      0
+    ],
+    [
+      108,
+      3661,
+      44741,
+      4392,
+      0
+    ],
+    [
+      8,
+      3,
+      4629,
+      41743,
+      2955
+    ],
+    [
+      0,
+      0,
+      1,
+      4572,
+      14167
+    ]
+  ],
+  "total_training_time_sec": 268.79
+}

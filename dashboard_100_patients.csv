@@ -1,0 +1,101 @@
+patient_id,age,gender_code,gender,spo2,heart_rate,bp_systolic,bp_diastolic,body_temp_c,respiratory_rate,ad8232_ecg_mv,ad8232_hrv_ms,ad8232_qrs_ms,ad8232_st_dev_mv,max30102_r_ratio,max30102_pi_pct,map_mmhg,pulse_pressure,shock_index,news2_score,symptom_chest_pain,symptom_shortness_breath,symptom_fever,symptom_dizziness,symptom_fatigue,symptom_palpitations,symptom_count,risk_score,risk_code,risk_category,is_high_risk,clinical_profile,patient_name,ward_room
+PAT-0192118,71,1,Male,91.96,116.4,67.2,55.2,39.51,29.0,0.815,8.6,101.4,0.139,0.731,0.42,59.2,12.0,1.733,10,0,1,1,0,1,1,4,94.44,4,Critical Risk,1,Sepsis / High Pyrexia,Mason Miller,ICU-110
+PAT-0932324,67,1,Male,85.64,134.6,159.4,58.8,38.45,23.2,0.988,25.5,95.8,0.148,0.9997,2.21,92.3,100.6,0.845,9,1,1,0,0,1,0,3,91.28,4,Critical Risk,1,Hypoxemia / Respiratory Distress,Aadhya Davis,ICU-109
+PAT-0847880,66,1,Male,89.54,123.5,72.5,60.5,39.84,25.8,0.785,15.7,103.8,0.09,0.8185,0.68,64.5,12.0,1.704,13,0,1,0,1,1,0,3,90.21,4,Critical Risk,1,Sepsis / High Pyrexia,Riya Taylor,ICU-104
+PAT-0932707,68,1,Male,90.02,141.0,144.1,86.8,36.36,22.1,0.733,14.8,127.4,0.254,0.7724,1.6,105.9,57.4,0.978,8,1,1,0,0,1,1,4,87.82,4,Critical Risk,1,Cardiac Arrhythmia / Ischemia,Meera Chopra,ICU-101
+PAT-0946562,75,1,Male,90.27,146.4,110.2,59.2,36.44,22.9,0.727,11.2,141.1,0.443,0.8036,0.74,76.2,51.0,1.329,8,1,0,0,0,0,1,2,80.5,4,Critical Risk,1,Cardiac Arrhythmia / Ischemia,Mia Wilson,ICU-119
+PAT-1126648,67,0,Female,90.47,127.3,199.3,117.8,37.5,21.4,1.304,7.4,128.3,0.002,0.8099,2.0,145.0,81.5,0.639,7,0,0,0,0,1,0,1,80.4,4,Critical Risk,1,Hypertensive Crisis,Pari Malhotra,ICU-116
+PAT-0663744,61,1,Male,86.16,106.7,132.3,75.8,38.04,31.2,1.04,11.3,106.8,0.048,0.9767,1.15,94.6,56.6,0.806,7,0,1,1,1,1,0,4,79.25,4,Critical Risk,1,Hypoxemia / Respiratory Distress,Ishaan Das,ICU-108
+PAT-1047918,63,0,Female,91.71,134.7,137.4,82.3,37.04,19.2,0.836,27.0,159.0,0.278,0.7317,0.98,100.6,55.1,0.98,3,1,1,0,0,0,1,3,78.15,4,Critical Risk,1,Cardiac Arrhythmia / Ischemia,Sai Smith,ICU-113
+PAT-0613837,71,1,Male,88.89,131.9,90.8,72.1,39.5,28.7,0.79,28.6,99.1,-0.053,0.8722,0.81,78.4,18.7,1.452,11,0,0,0,1,1,1,3,77.2,4,Critical Risk,1,Sepsis / High Pyrexia,Kabir Bhat,ICU-105
+PAT-0186398,50,0,Female,89.55,147.3,156.7,83.4,36.76,22.2,0.657,16.0,112.7,0.21,0.8342,0.2,107.8,73.3,0.94,8,0,1,0,0,1,1,3,77.19,4,Critical Risk,1,Cardiac Arrhythmia / Ischemia,Meera Rao,ICU-114
+PAT-1658520,51,1,Male,88.6,128.2,119.8,55.3,39.48,25.1,0.649,14.5,92.8,-0.096,0.8752,1.21,76.8,64.5,1.07,10,0,1,1,0,0,1,3,76.62,4,Critical Risk,1,Sepsis / High Pyrexia,Amelia Verma,ICU-102
+PAT-0814930,29,0,Female,82.57,135.1,111.1,70.9,37.16,22.6,1.258,20.8,109.4,-0.125,1.0934,1.0,84.3,40.2,1.216,8,0,1,0,1,1,0,3,76.61,4,Critical Risk,1,Hypoxemia / Respiratory Distress,Harper Garcia,ICU-103
+PAT-1387167,65,1,Male,84.78,112.2,103.7,70.4,38.38,27.2,0.988,22.5,123.7,-0.106,1.0324,0.2,81.5,33.3,1.083,10,0,0,1,0,1,1,3,76.22,4,Critical Risk,1,Hypoxemia / Respiratory Distress,Jacob Miller,ICU-107
+PAT-0421082,74,0,Female,84.29,121.5,110.6,62.7,39.34,29.7,1.12,25.6,107.3,0.04,1.0421,0.68,78.7,48.0,1.098,10,0,0,0,0,1,0,1,74.34,4,Critical Risk,1,Sepsis / High Pyrexia,Aarav Jones,ICU-117
+PAT-0044984,66,1,Male,86.75,126.3,117.4,64.5,37.43,30.9,0.697,14.2,98.0,-0.071,0.9581,1.54,82.2,52.9,1.076,8,1,1,0,0,1,0,3,74.0,4,Critical Risk,1,Hypoxemia / Respiratory Distress,Arjun Sen,ICU-115
+PAT-0920143,57,1,Male,92.63,140.9,85.1,57.5,39.71,30.6,0.627,17.5,113.8,0.022,0.7123,1.54,66.7,27.6,1.656,13,0,1,1,0,1,0,3,73.57,4,Critical Risk,1,Sepsis / High Pyrexia,Aarav Miller,ICU-106
+PAT-1298802,61,0,Female,87.62,105.9,148.7,79.9,38.24,20.3,1.044,20.0,91.9,0.023,0.9188,1.35,102.8,68.9,0.712,5,0,1,1,0,0,1,3,73.35,4,Critical Risk,1,Hypoxemia / Respiratory Distress,Evelyn Malhotra,ICU-120
+PAT-1316633,89,0,Female,83.44,112.4,115.9,91.7,36.2,30.8,1.061,14.6,81.1,-0.119,1.0748,0.45,99.8,24.1,0.97,8,0,1,0,0,0,1,2,73.08,4,Critical Risk,1,Hypoxemia / Respiratory Distress,Mason Sharma,ICU-118
+PAT-1790044,68,0,Female,95.42,119.4,85.7,69.0,39.62,29.9,0.829,6.4,110.7,-0.084,0.5965,1.23,74.5,16.8,1.392,10,0,1,1,1,1,1,5,72.97,4,Critical Risk,1,Sepsis / High Pyrexia,Priya Malhotra,ICU-111
+PAT-1670816,83,0,Female,80.32,127.6,99.8,79.3,37.19,29.4,0.74,23.8,127.7,-0.087,1.186,1.51,86.1,20.4,1.279,10,0,0,0,0,0,1,1,72.04,4,Critical Risk,1,Hypoxemia / Respiratory Distress,Emma Sharma,ICU-112
+PAT-0371809,58,0,Female,85.0,114.8,142.3,75.6,36.84,27.1,0.962,17.8,114.2,-0.034,1.0022,0.83,97.8,66.8,0.807,8,0,1,0,1,0,0,2,71.78,3,High Risk,1,Hypoxemia / Respiratory Distress,Arjun Miller,HDU-126
+PAT-1754000,74,1,Male,90.79,133.7,135.0,70.1,36.91,25.1,0.614,14.0,130.7,0.146,0.7851,1.62,91.8,64.9,0.99,9,0,1,0,0,1,1,3,70.05,3,High Risk,1,Cardiac Arrhythmia / Ischemia,Lucas Bhat,HDU-131
+PAT-0558945,94,1,Male,82.72,119.7,121.9,87.0,36.5,30.8,1.003,11.1,97.0,0.082,1.084,0.25,98.6,34.9,0.982,8,0,0,0,1,1,0,2,68.37,3,High Risk,1,Hypoxemia / Respiratory Distress,Liam Williams,HDU-124
+PAT-0202060,67,0,Female,93.39,121.4,132.3,80.7,37.2,24.7,1.115,15.7,140.7,0.275,0.6407,1.35,97.9,51.6,0.918,2,1,1,0,0,0,1,3,66.99,3,High Risk,1,Cardiac Arrhythmia / Ischemia,Ananya Gupta,HDU-132
+PAT-0025247,60,0,Female,85.51,113.4,110.6,92.4,37.79,27.9,0.868,25.4,111.0,-0.054,1.0013,1.11,98.5,18.2,1.025,8,0,1,0,1,0,0,2,65.25,3,High Risk,1,Hypoxemia / Respiratory Distress,Saanvi Gupta,HDU-134
+PAT-1570799,76,1,Male,85.8,105.5,126.9,78.9,37.5,28.8,0.688,18.8,116.6,0.005,0.9836,1.14,94.9,48.0,0.831,7,0,1,0,0,1,0,2,62.95,3,High Risk,1,Hypoxemia / Respiratory Distress,Pari Jones,HDU-140
+PAT-0913131,54,1,Male,81.18,119.3,126.5,71.8,36.94,21.6,1.038,13.4,100.7,0.093,1.1647,0.76,90.0,54.8,0.943,7,0,0,0,0,1,0,1,62.49,3,High Risk,1,Hypoxemia / Respiratory Distress,Mia Miller,HDU-123
+PAT-0123321,50,0,Female,92.86,131.3,115.1,96.4,37.7,24.7,0.876,5.0,136.8,0.37,0.6884,1.57,102.6,18.7,1.141,5,1,0,0,0,0,0,1,62.47,3,High Risk,1,Cardiac Arrhythmia / Ischemia,Vivaan Verma,HDU-127
+PAT-1062434,75,0,Female,93.22,111.6,162.6,97.3,37.95,20.7,0.961,39.7,120.5,0.172,0.6656,2.6,119.0,65.3,0.687,2,1,0,0,1,0,0,2,61.83,3,High Risk,1,Moderate Cardiopulmonary Stress,Vikram Johnson,HDU-129
+PAT-0099232,31,0,Female,96.71,146.5,84.8,64.3,40.03,20.1,0.733,14.1,106.3,-0.049,0.5158,1.07,71.1,20.5,1.728,8,0,0,1,0,1,0,2,61.43,3,High Risk,1,Sepsis / High Pyrexia,Ayaan Chopra,HDU-141
+PAT-0955017,60,0,Female,88.57,89.5,145.0,70.7,36.7,27.5,0.697,21.4,96.5,0.086,0.8576,1.54,95.4,74.3,0.617,6,1,1,0,0,1,0,3,59.85,3,High Risk,1,Hypoxemia / Respiratory Distress,Aarav Bose,HDU-133
+PAT-1551750,82,1,Male,89.11,105.3,142.1,91.5,37.44,27.9,0.927,21.9,95.6,-0.129,0.8431,1.85,108.3,50.6,0.741,7,0,1,0,0,1,0,2,59.48,3,High Risk,1,Hypoxemia / Respiratory Distress,Ava Sharma,HDU-137
+PAT-0187708,75,1,Male,92.32,132.9,135.0,78.0,37.25,23.1,0.814,28.5,126.8,0.127,0.7229,0.76,97.0,57.0,0.985,7,0,1,0,0,0,1,2,58.25,3,High Risk,1,Cardiac Arrhythmia / Ischemia,Ava Kapoor,HDU-139
+PAT-1076220,45,0,Female,86.55,78.1,130.8,85.1,38.0,22.9,0.982,22.8,95.2,-0.007,0.9293,1.3,100.3,45.7,0.597,5,0,1,1,0,1,0,3,57.57,3,High Risk,1,Hypoxemia / Respiratory Distress,Meera Chopra,HDU-142
+PAT-0505957,64,1,Male,82.84,85.6,112.2,65.8,37.06,23.7,0.693,18.0,109.4,0.004,1.1009,1.16,81.3,46.4,0.762,5,0,1,0,0,0,0,1,56.08,3,High Risk,1,Hypoxemia / Respiratory Distress,Noah Kulkarni,HDU-125
+PAT-1178964,44,0,Female,89.79,118.0,126.2,77.1,37.3,30.1,0.814,24.2,103.9,0.072,0.7964,0.79,93.4,49.1,0.935,8,0,1,0,0,1,1,3,55.61,3,High Risk,1,Hypoxemia / Respiratory Distress,Emma Patel,HDU-130
+PAT-1442097,71,0,Female,93.65,90.0,199.2,117.2,37.04,16.2,1.223,19.3,110.9,0.119,0.6592,1.24,144.5,82.0,0.452,0,0,0,0,0,0,0,0,55.43,3,High Risk,1,Hypertensive Crisis,Mia Joshi,HDU-121
+PAT-0122235,47,1,Male,93.69,98.8,206.8,131.7,37.02,22.0,1.317,14.0,112.7,-0.056,0.6608,2.65,156.7,75.2,0.477,3,0,1,0,0,1,0,2,55.02,3,High Risk,1,Hypertensive Crisis,Amelia Smith,HDU-122
+PAT-1388344,49,1,Male,86.33,111.2,108.5,72.4,36.45,26.5,0.982,26.4,114.9,0.043,0.9261,1.37,84.4,36.1,1.025,9,0,1,0,0,0,0,1,54.75,3,High Risk,1,Hypoxemia / Respiratory Distress,Ayaan Wilson,HDU-136
+PAT-1369431,65,1,Male,93.12,119.5,104.0,61.1,39.61,21.9,1.198,13.2,81.2,-0.051,0.6643,0.69,75.4,43.0,1.148,7,0,0,0,0,0,0,0,54.23,3,High Risk,1,Sepsis / High Pyrexia,Riya Sen,HDU-138
+PAT-0512033,73,0,Female,93.13,127.0,135.3,78.1,37.39,22.2,0.672,15.9,128.7,0.136,0.682,1.44,97.2,57.1,0.939,4,0,0,0,0,1,1,2,54.04,3,High Risk,1,Cardiac Arrhythmia / Ischemia,Rohan Chopra,HDU-128
+PAT-0457001,63,0,Female,96.58,109.2,175.9,111.7,37.22,21.7,1.339,20.9,121.0,0.201,0.5331,1.31,133.1,64.2,0.621,3,0,0,0,0,1,1,2,52.61,3,High Risk,1,Hypertensive Crisis,Isabella Bose,HDU-135
+PAT-1589501,51,0,Female,95.3,104.7,198.3,108.0,36.98,21.5,1.038,36.7,121.2,0.057,0.5812,1.49,138.1,90.3,0.528,3,1,0,0,0,1,1,3,51.9,2,Moderate Risk,0,Hypertensive Crisis,Sophia Iyer,WARD-160
+PAT-0373591,52,1,Male,94.5,78.7,187.0,125.0,37.7,19.1,1.013,5.0,113.8,-0.102,0.6348,0.95,145.7,62.0,0.421,1,0,0,0,0,0,0,0,51.73,2,Moderate Risk,0,Hypertensive Crisis,Olivia Kapoor,WARD-149
+PAT-0096444,46,1,Male,91.45,92.5,179.7,89.5,37.11,16.6,1.029,19.0,82.4,0.028,0.7505,2.28,119.6,90.2,0.515,1,0,1,0,0,1,0,2,49.85,2,Moderate Risk,0,Moderate Cardiopulmonary Stress,Ira Taylor,WARD-145
+PAT-1433201,64,0,Female,94.2,84.1,197.1,114.9,36.66,19.9,0.976,22.4,86.5,0.12,0.6373,2.12,142.3,82.2,0.427,1,0,0,0,1,0,0,1,48.99,2,Moderate Risk,0,Hypertensive Crisis,Ira Kapoor,WARD-158
+PAT-0306410,59,1,Male,91.01,91.2,160.7,79.9,37.46,20.4,1.004,5.0,101.0,0.019,0.7333,1.85,106.8,80.8,0.567,1,0,0,0,0,0,0,0,48.43,2,Moderate Risk,0,Moderate Cardiopulmonary Stress,Logan Davis,WARD-155
+PAT-1036612,55,0,Female,95.46,91.0,180.3,123.4,36.55,22.8,1.477,34.4,117.2,-0.08,0.5969,2.38,142.4,56.8,0.505,2,0,1,0,1,0,0,2,47.23,2,Moderate Risk,0,Hypertensive Crisis,Reyansh Iyer,WARD-154
+PAT-0044583,52,0,Female,95.58,111.6,84.4,56.7,38.88,27.5,0.94,15.6,91.8,0.102,0.5807,0.39,65.9,27.6,1.324,9,0,1,1,0,1,0,3,47.03,2,Moderate Risk,0,Sepsis / High Pyrexia,Ayaan Kapoor,WARD-165
+PAT-0056702,50,0,Female,91.4,86.4,151.3,85.3,37.74,25.8,0.834,27.4,113.6,0.088,0.7408,2.07,107.3,66.1,0.571,3,0,1,0,0,1,0,2,46.73,2,Moderate Risk,0,Moderate Cardiopulmonary Stress,Ananya Reddy,WARD-146
+PAT-1088761,54,0,Female,95.17,86.9,187.1,87.8,37.03,25.4,1.489,33.9,109.2,0.144,0.6363,1.72,120.9,99.3,0.464,3,1,0,0,1,0,0,2,46.67,2,Moderate Risk,0,Hypertensive Crisis,Myra Iyer,WARD-159
+PAT-1295164,24,0,Female,95.51,129.7,121.8,66.8,39.2,23.2,0.95,25.6,99.4,-0.11,0.5953,0.85,85.1,55.0,1.064,6,0,0,1,0,0,1,2,46.47,2,Moderate Risk,0,Sepsis / High Pyrexia,Nikhil Singh,WARD-150
+PAT-0839973,35,1,Male,92.87,94.1,175.4,119.6,36.74,16.6,1.15,26.8,121.3,0.037,0.6916,0.59,138.2,55.8,0.536,3,0,0,0,1,0,0,1,46.25,2,Moderate Risk,0,Hypertensive Crisis,Mia Mehta,WARD-152
+PAT-1006539,52,0,Female,94.43,96.1,177.3,101.3,36.58,23.6,1.504,18.8,133.4,0.033,0.6186,2.13,126.6,75.9,0.542,4,0,0,0,0,1,0,1,45.63,2,Moderate Risk,0,Hypertensive Crisis,Vivaan Garcia,WARD-157
+PAT-1115972,49,0,Female,94.5,79.8,156.2,87.0,38.19,16.4,0.988,25.3,107.7,-0.174,0.6369,2.02,110.1,69.1,0.511,2,1,0,1,0,0,0,2,44.82,2,Moderate Risk,0,Moderate Cardiopulmonary Stress,Ethan Miller,WARD-143
+PAT-1009392,67,1,Male,94.87,96.4,179.1,98.7,36.59,24.5,1.053,22.6,114.2,-0.035,0.58,2.19,125.5,80.4,0.538,2,1,0,0,0,0,0,1,44.71,2,Moderate Risk,0,Hypertensive Crisis,Krishna Sharma,WARD-151
+PAT-1159979,49,0,Female,93.96,99.5,172.5,90.4,37.27,15.7,1.109,23.2,94.8,0.12,0.6205,1.67,117.8,82.1,0.577,1,0,0,0,0,0,0,0,44.42,2,Moderate Risk,0,Moderate Cardiopulmonary Stress,Vihaan Iyer,WARD-163
+PAT-0205769,47,0,Female,93.08,112.0,172.8,74.9,36.91,18.3,0.982,26.1,99.9,0.02,0.6739,2.73,107.5,97.9,0.648,2,0,0,0,0,0,1,1,44.36,2,Moderate Risk,0,Moderate Cardiopulmonary Stress,Siddharth Das,WARD-144
+PAT-0015428,50,0,Female,91.58,92.4,154.6,100.2,37.52,18.5,0.913,19.4,84.6,0.076,0.7314,1.98,118.3,54.5,0.598,1,0,1,0,0,0,0,1,43.78,2,Moderate Risk,0,Moderate Cardiopulmonary Stress,Isabella Bose,WARD-164
+PAT-1369787,59,0,Female,94.62,115.6,173.8,119.2,36.85,18.1,1.361,38.8,95.1,0.19,0.615,1.64,137.4,54.6,0.665,3,0,0,1,0,1,0,2,43.47,2,Moderate Risk,0,Hypertensive Crisis,Aarav Davis,WARD-162
+PAT-1041485,51,0,Female,93.67,69.6,164.6,84.4,37.97,24.0,1.166,24.9,102.4,-0.068,0.6389,0.79,111.1,80.2,0.423,2,0,0,1,0,0,0,1,42.33,2,Moderate Risk,0,Moderate Cardiopulmonary Stress,Meera Smith,WARD-147
+PAT-0791931,66,0,Female,93.78,93.0,153.9,85.2,37.75,16.3,0.989,21.1,101.2,0.081,0.6523,1.29,108.1,68.7,0.604,1,0,0,0,0,0,0,0,38.25,2,Moderate Risk,0,Moderate Cardiopulmonary Stress,Ayaan Kapoor,WARD-153
+PAT-0126883,68,1,Male,92.5,93.8,145.4,97.3,37.76,19.9,1.119,35.9,101.6,0.043,0.7172,0.79,113.3,48.1,0.645,3,0,0,0,0,1,0,1,38.14,2,Moderate Risk,0,Moderate Cardiopulmonary Stress,Krishna Smith,WARD-148
+PAT-1125054,86,0,Female,95.12,112.9,150.8,99.2,37.11,20.8,0.991,22.8,109.6,0.047,0.6233,1.97,116.4,51.6,0.749,2,0,0,0,0,0,0,0,35.23,2,Moderate Risk,0,Moderate Cardiopulmonary Stress,Liam Sen,WARD-161
+PAT-0708999,60,1,Male,93.63,99.4,149.6,101.1,37.45,17.1,1.14,38.2,109.1,0.013,0.6195,1.42,117.3,48.4,0.664,1,0,0,0,0,0,0,0,33.38,2,Moderate Risk,0,Moderate Cardiopulmonary Stress,Vikram Rao,WARD-156
+PAT-0977196,55,0,Female,93.02,92.3,125.3,110.8,37.02,19.0,1.097,15.9,123.4,-0.072,0.6949,2.17,115.6,14.5,0.737,1,0,0,0,0,0,0,0,32.61,1,Low Risk,0,Moderate Cardiopulmonary Stress,Meera Verma,OPD-183
+PAT-1597737,59,0,Female,94.67,101.4,138.9,101.4,37.44,22.6,1.087,39.0,116.4,0.098,0.618,2.56,113.9,37.5,0.73,4,0,0,0,0,0,1,1,31.44,1,Low Risk,0,Moderate Cardiopulmonary Stress,James Sen,OPD-173
+PAT-0804900,73,1,Male,94.5,92.9,147.0,85.4,37.42,22.1,1.143,35.0,104.7,0.094,0.6182,1.53,105.9,61.7,0.632,4,0,0,0,0,0,0,0,31.38,1,Low Risk,0,Moderate Cardiopulmonary Stress,Emma Kapoor,OPD-176
+PAT-1513317,63,0,Female,96.33,97.8,153.1,88.8,37.09,21.0,1.025,9.6,108.4,0.023,0.576,2.2,110.2,64.3,0.639,1,0,0,0,0,0,0,0,30.34,1,Low Risk,0,Moderate Cardiopulmonary Stress,Kiara Davis,OPD-171
+PAT-1662875,40,1,Male,94.68,113.5,137.1,98.4,37.1,19.1,1.069,29.7,87.5,0.027,0.642,1.69,111.3,38.7,0.828,3,0,0,0,0,1,1,2,30.33,1,Low Risk,0,Moderate Cardiopulmonary Stress,Ishaan Williams,OPD-169
+PAT-0404135,59,1,Male,92.12,75.1,137.4,88.0,36.84,18.1,0.717,28.9,94.0,0.004,0.6848,1.78,104.5,49.5,0.546,2,0,0,0,0,0,0,0,29.69,1,Low Risk,0,Moderate Cardiopulmonary Stress,Lucas Iyer,OPD-168
+PAT-0781140,61,0,Female,97.55,98.2,170.5,113.3,37.48,24.4,1.257,32.2,83.5,0.072,0.5036,1.38,132.3,57.2,0.576,1,0,0,0,0,0,0,0,28.88,1,Low Risk,0,Hypertensive Crisis,Riya Miller,OPD-182
+PAT-0581666,50,0,Female,93.7,63.7,142.5,102.4,37.1,19.8,0.986,31.6,116.4,0.139,0.6532,2.92,115.8,40.2,0.447,0,0,0,0,0,0,0,0,28.54,1,Low Risk,0,Moderate Cardiopulmonary Stress,Logan Brown,OPD-180
+PAT-0861002,36,1,Male,94.82,107.8,106.8,82.5,37.5,22.3,0.973,34.8,120.0,0.018,0.6064,2.1,90.6,24.3,1.009,5,0,0,0,0,1,0,1,25.16,1,Low Risk,0,Moderate Cardiopulmonary Stress,Riya Chopra,OPD-177
+PAT-0534134,46,1,Male,96.62,96.2,149.7,87.5,37.57,14.4,0.839,42.2,99.0,0.057,0.5505,4.01,108.2,62.2,0.642,1,0,0,0,0,0,0,0,22.04,1,Low Risk,0,Mild Hypertension / Pre-Metabolic,Vikram Davis,OPD-166
+PAT-0477203,78,1,Male,93.79,63.9,126.2,87.3,36.83,17.3,1.069,33.8,90.5,0.046,0.6418,1.68,100.3,38.8,0.506,0,0,0,0,0,0,0,0,21.92,1,Low Risk,0,Mild Hypertension / Pre-Metabolic,Aditya Chopra,OPD-167
+PAT-1323324,59,1,Male,94.39,91.8,128.1,83.2,36.83,17.2,1.102,40.8,92.7,0.077,0.6296,2.97,98.2,44.9,0.716,2,0,0,0,0,0,0,0,21.75,1,Low Risk,0,Mild Hypertension / Pre-Metabolic,Abigail Taylor,OPD-170
+PAT-1378655,60,0,Female,95.41,76.0,139.1,96.1,37.56,21.4,0.942,47.4,87.2,-0.077,0.5958,1.25,110.4,43.0,0.547,2,0,0,0,0,0,0,0,21.65,1,Low Risk,0,Moderate Cardiopulmonary Stress,Ayaan Wilson,OPD-172
+PAT-0432574,48,1,Male,95.28,90.9,129.4,83.8,36.65,15.8,1.284,33.8,107.0,0.0,0.6074,2.98,99.0,45.6,0.703,0,0,0,1,0,0,0,1,21.5,1,Low Risk,0,Mild Hypertension / Pre-Metabolic,Ishaan Sharma,OPD-184
+PAT-0731147,35,0,Female,96.41,79.2,158.8,87.8,36.69,13.9,1.011,39.9,82.4,-0.037,0.5354,3.06,111.5,71.0,0.499,0,0,0,0,0,0,0,0,21.37,1,Low Risk,0,Mild Hypertension / Pre-Metabolic,Liam Malhotra,OPD-185
+PAT-0271474,61,1,Male,95.19,76.7,129.4,93.8,37.05,19.4,1.169,25.2,105.3,0.135,0.5619,1.38,105.6,35.6,0.593,0,0,0,0,0,0,0,0,21.19,1,Low Risk,0,Moderate Cardiopulmonary Stress,Aditya Taylor,OPD-178
+PAT-0549284,48,0,Female,96.88,73.8,153.6,88.1,36.97,18.3,0.892,46.9,95.7,0.037,0.5308,2.59,109.9,65.5,0.481,0,0,0,0,1,0,0,1,20.86,1,Low Risk,0,Mild Hypertension / Pre-Metabolic,Saanvi Malhotra,OPD-175
+PAT-0765369,57,0,Female,96.72,72.8,142.9,89.3,36.64,18.6,1.04,17.2,88.2,-0.026,0.5298,2.45,107.1,53.6,0.51,0,0,0,0,1,1,0,2,20.75,1,Low Risk,0,Mild Hypertension / Pre-Metabolic,Ayaan Singh,OPD-174
+PAT-0089556,56,0,Female,94.69,72.4,146.9,88.5,36.82,14.3,1.235,38.3,90.5,0.012,0.6264,3.29,108.0,58.4,0.493,1,0,0,0,0,0,0,0,20.64,1,Low Risk,0,Mild Hypertension / Pre-Metabolic,Noah Sharma,OPD-181
+PAT-1592028,47,0,Female,95.42,72.7,136.9,75.3,36.84,18.0,1.127,44.8,107.3,0.017,0.5941,1.67,95.8,61.6,0.531,0,0,0,0,0,0,0,0,19.75,1,Low Risk,0,Mild Hypertension / Pre-Metabolic,Mia Sharma,OPD-179
+PAT-0960536,46,0,Female,96.27,80.5,140.0,89.4,37.14,14.9,1.297,35.7,78.9,0.048,0.5353,2.74,106.3,50.6,0.575,0,0,0,0,0,0,0,0,14.98,0,Normal,0,Mild Hypertension / Pre-Metabolic,Liam Sen,OPD-200
+PAT-1411766,64,0,Female,95.27,74.3,129.4,77.7,37.39,16.3,1.235,33.4,96.6,0.041,0.5709,4.08,94.9,51.7,0.574,0,0,0,0,0,0,0,0,14.4,0,Normal,0,Mild Hypertension / Pre-Metabolic,Ava Bhat,OPD-187
+PAT-0747686,49,1,Male,95.5,76.8,133.2,79.7,36.18,17.8,1.196,32.6,110.0,-0.008,0.5854,3.19,97.5,53.5,0.577,0,0,0,0,0,0,0,0,13.06,0,Normal,0,Mild Hypertension / Pre-Metabolic,Ava Taylor,OPD-198
+PAT-0373215,46,1,Male,96.39,79.5,137.7,75.9,37.2,18.0,1.022,42.2,97.5,0.032,0.543,1.95,96.5,61.9,0.577,0,0,0,0,0,1,0,1,12.16,0,Normal,0,Mild Hypertension / Pre-Metabolic,Jacob Garcia,OPD-199
+PAT-1170256,41,0,Female,96.53,90.9,126.9,77.4,36.95,18.1,1.094,47.7,93.0,0.005,0.5363,1.35,93.9,49.6,0.716,0,1,0,0,0,0,0,1,11.32,0,Normal,0,Mild Hypertension / Pre-Metabolic,Ishaan Chopra,OPD-194
+PAT-0652784,19,0,Female,97.96,75.5,119.1,64.4,36.55,14.7,0.984,28.5,91.0,0.027,0.4796,3.77,82.6,54.8,0.634,0,0,0,0,0,1,0,1,10.7,0,Normal,0,Healthy Baseline,Emma Brown,OPD-192
+PAT-0976038,32,0,Female,98.62,71.9,97.5,73.3,36.85,14.4,1.199,64.1,91.7,0.016,0.4646,2.01,81.3,24.2,0.738,2,0,1,0,0,0,0,1,8.42,0,Normal,0,Healthy Baseline,Evelyn Sen,OPD-193
+PAT-1001189,45,0,Female,99.61,78.5,111.1,78.1,36.73,16.0,1.241,54.5,94.7,0.032,0.4001,3.17,89.1,33.1,0.707,0,0,0,0,0,0,0,0,7.34,0,Normal,0,Healthy Baseline,Emma Jones,OPD-195
+PAT-0171558,47,1,Male,97.85,64.3,110.3,75.5,36.86,17.5,0.994,33.4,72.9,0.017,0.4709,4.05,87.1,34.8,0.583,0,0,0,0,0,1,0,1,6.55,0,Normal,0,Healthy Baseline,Krishna Patel,OPD-188
+PAT-0900826,30,0,Female,99.2,75.1,107.5,64.2,36.62,15.0,1.156,36.3,72.9,0.007,0.4324,3.92,78.6,43.3,0.699,1,0,0,0,0,0,0,0,6.15,0,Normal,0,Healthy Baseline,Sai Sharma,OPD-189
+PAT-1649358,44,0,Female,97.34,82.8,128.6,83.6,37.01,19.8,1.044,29.1,99.6,0.002,0.5371,1.46,98.6,45.0,0.644,0,0,0,0,0,0,0,0,4.08,0,Normal,0,Mild Hypertension / Pre-Metabolic,Sara Singh,OPD-196
+PAT-1006715,18,1,Male,98.25,83.6,110.7,70.7,36.58,15.6,1.027,60.0,91.4,0.012,0.4563,4.57,84.0,40.0,0.755,0,0,0,0,0,0,0,0,2.95,0,Normal,0,Healthy Baseline,Saanvi Nair,OPD-186
+PAT-0350312,45,0,Female,98.43,67.7,109.0,80.7,36.51,11.9,1.178,36.4,90.0,0.019,0.4704,3.29,90.2,28.3,0.621,1,0,0,0,0,0,0,0,2.25,0,Normal,0,Healthy Baseline,Ira Bhat,OPD-190
+PAT-0922501,27,0,Female,100.0,67.1,128.1,74.8,36.78,17.2,1.321,55.8,81.8,0.006,0.4126,2.59,92.6,53.2,0.524,0,0,0,0,0,0,0,0,1.0,0,Normal,0,Healthy Baseline,Jacob Joshi,OPD-191
+PAT-0691228,47,0,Female,98.71,62.5,117.9,82.1,36.99,15.8,0.965,28.5,93.0,0.046,0.4409,3.47,94.0,35.8,0.53,0,0,0,0,0,0,0,0,1.0,0,Normal,0,Mild Hypertension / Pre-Metabolic,Isabella Williams,OPD-197
